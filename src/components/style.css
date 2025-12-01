@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.book_card{
+    width: 250px;
+    height: 400px;
+    border-radius: 10px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+    margin: 20px;
+    transition: transform 0.2s;
+    overflow: hidden;
+}
+.book_card:hover{
+    transform: scale(1.1);
+}
+.book_cover{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.book_list{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.book_desc{
+    padding: 15px;
+}
+
+.book_title{
+    margin-bottom: 10px;
+    font-size: 1em;
+    text-align: center;
+}
+.book_author{
+    margin-bottom: 10px;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.search{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.search_input{
+    width: 400px;
+    margin-right: 10px;
+    height: 30px;
+}
+.search-click{
+    margin: 20px;
+}
+
+.list{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+.list li{
+    margin: 10px;
+    font-size: medium;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: large;
+    text-align: center;
+}
